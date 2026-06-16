@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pizzaria Monte Castelo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVEGAÇÃO -->
+  <nav>
+    <div class="nav-logo">
+      <span>🍕</span> Monte Castelo
+    </div>
+    <ul class="nav-links">
+      <li><a href="#cardapio">Cardápio</a></li>
+      <li><a href="#sobre">Sobre</a></li>
+      <li><a href="#contato">Contato</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-circles"></div>
+    <div class="hero-pizza">🍕</div>
+    <div class="hero-tag">Desde 1976 — Ribeirão Pires, SP</div>
+    <h1>Tradição e sabor<br>em cada <em>fatia</em></h1>
+    <p>Massa fina, ingredientes frescos e muito amor em cada pizza</p>
+    <div class="hero-cta">
+      <a class="btn-primary" href="#cardapio">Ver cardápio completo</a>
+      <a class="btn-outline" href="https://wa.me/5511000000000" target="_blank">Pedir pelo WhatsApp</a>
+    </div>
+  </section>
+
+  <!-- FAIXA SINCE -->
+  <div class="since-banner">⭐ Mais de 48 anos servindo as melhores pizzas da região ⭐</div>
+
+  <!-- CARDÁPIO -->
+  <section id="cardapio">
+    <div class="section-header reveal">
+      <div class="section-tag">Nosso Cardápio</div>
+      <h2>Feito com <span>paixão</span> e tradição</h2>
+      <div class="section-divider"></div>
+      <p>Escolha a categoria e descubra nossos sabores irresistíveis</p>
+    </div>
+
+    <!-- FILTROS -->
+    <div class="categories-nav reveal">
+      <button class="cat-btn active" onclick="filterCat('all', this)">Tudo</button>
+      <button class="cat-btn" onclick="filterCat('pizza-grande', this)">🍕 Pizza Grande (8 fatias)</button>
+      <button class="cat-btn" onclick="filterCat('pizza-broto', this)">🍕 Broto (4 fatias)</button>
+      <button class="cat-btn" onclick="filterCat('pizza-doce', this)">🍬 Pizza Doce</button>
+      <button class="cat-btn" onclick="filterCat('pastel', this)">🥟 Pastéis</button>
+      <button class="cat-btn" onclick="filterCat('salgado', this)">🧆 Salgados</button>
+      <button class="cat-btn" onclick="filterCat('bebida', this)">🥤 Bebidas</button>
+    </div>
+
+    <div class="menu-section">
+
+      <!-- PIZZA GRANDE -->
+      <div id="sec-pizza-grande" class="menu-cat active reveal-left">
+        <div class="menu-section-title">🍕 Pizza Grande — 8 Fatias</div>
+        <div class="menu-grid">
+
+          <div class="menu-card reveal-scale" style="transition-delay: 0.05s">
+            <div class="menu-card-img">
+              <span class="badge-hit">+ Pedido</span>🍕
+            </div>
+            <div class="menu-card-body">
+              <div class="menu-card-name">Calabresa</div>
+              <div class="menu-card-desc">Molho de tomate, mussarela, calabresa fatiada e cebola</div>
+              <div class="menu-card-footer">
+                <span class="menu-card-price">R$ 49,90</span>
+                <span class="menu-card-size">8 fatias</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="menu-card reveal-scale" style="transition-delay: 0.10s">
+            <div class="menu-card-img">🍕</div>
+            <div class="menu-card-body">
+              <div class="menu-card-name">Mussarela</div>
+              <div class="menu-card-desc">Molho de tomate, mussarela fresca e orégano</div>
+              <div class="menu-card-footer">
+                <span class="menu-card-price">R$ 46,90</span>
+                <span class="menu-card-size">8 fatias</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="menu-card reveal-scale" style="transition-delay: 0.15s">
+            <div class="menu-card-img">
+              <span class="badge-new">Novidade</span>🍕
+            </div>
+            <div class="menu-card-body">
+              <div class="menu-card-name">Frango com Catupiry</div>
+              <div class="menu-card-desc">Frango desfiado temperado, catupiry cremoso e mussarela</div>
+              <div class="menu-card-footer">
+                <span class="menu-card-price">R$ 54,90</span>
+                <span class="menu-card-size">8 fatias</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="menu-card reveal-scale" style="transition-delay: 0.20s">
+            <div class="menu-card-img">🍕</div>
+            <div class="menu-card-body">
+              <div class="menu-card-name">4 Queijos</div>
+              <div class="menu-card-desc">Mussarela, parmesão, provolone e catupiry</div>
+              <div class="menu-card-footer">
+                <span class="menu-card-price">R$ 57,90</span>
+                <span class="menu-card-size">8 fatias</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="menu-card reveal-scale" style="transition-delay: 0.25s">
+            <div class="menu-card-img">🍕</div>
+            <div class="menu-card-body">
+              <div class="menu-card-name">Portuguesa</div>
+              <div class="menu-card-desc">Presunto, ovos, cebola, azeitonas e mussarela</div>
+              <div class="menu-card-footer">
+                <span class="menu-card-price">R$ 52,90</span>
+                <span class="menu-card-size">8 fatias</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="menu-card reveal-scale" style="transition-delay: 0.30s">
+            <div class="menu-card-img">
+              <span class="badge-hit">+ Pedido</span>🍕
+            </div>
+            <div class="menu-card-body">
+              <div class="menu-card-name">Namorados</div>
+              <div class="menu-card-desc">Molho especial, presunto, palmito, milho e mussarela</div>
+              <div class="menu-card-footer">
+                <span class="menu-card-price">R$ 55,90</span>
+                <span class="menu-card-size">8 fatias</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- BROTO -->
+      <div id="sec-pizza-broto" class="menu-cat reveal-left">
+        <div class="menu-section-title">🍕 Broto — 4 Fatias</div>
+        <div class="menu-grid">
+
+          <div class="menu-card reveal-scale">
+            <div class="menu-card-img">🍕</div>
+            <div class="menu-card-body">
+              <div class="menu-card-name">Broto Calabresa</div>
+              <div class="menu-card-desc">Versão menor da nossa clássica calabresa</div>
+              <div class="menu-card-footer">
+                <span class="menu-card-price">R$ 28,90</span>
+                <span class="menu-card-size">4 fatias</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="menu-card reveal-scale">
+            <div class="menu-card-img">🍕</div>
+            <div class="menu-card-body">
+              <div class="menu-card-name">Broto Mussarela</div>
+              <div class="menu-card-desc">Molho e mussarela fresquinha</div>
+              <div class="menu-card-footer">
+                <span class="menu-card-price">R$ 26,90</span>
+                <span class="menu-card-size">4 fatias</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="menu-card reveal-scale">
+            <div class="menu-card-img">🍕</div>
+            <div class="menu-card-body">
+              <div class="menu-card-name">Broto 4 Queijos</div>
+              <div class="menu-card-desc">Quatro queijos selecionados no broto</div>
+              <div class="menu-card-footer">
+                <span class="menu-card-price">R$ 32,90</span>
+                <span class="menu-card-size">4 fatias</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- PIZZA DOCE -->
+      <div id="sec-pizza-doce" class="menu-cat reveal-left">
+        <div class="menu-section-title">🍬 Pizza Doce</div>
+        <div class="menu-grid">
+
+          <div class="menu-card reveal-scale">
+            <div class="menu-card-img">🍫</div>
+            <div class="menu-card-body">
+              <div class="menu-card-name">Banana com Chocolate</div>
+              <div class="menu-card-desc">Banana, chocolate derretido e canela</div>
+              <div class="menu-card-footer">
+                <span class="menu-card-price">R$ 44,90</span>
+                <span class="menu-card-size">8 fatias</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="menu-card reveal-scale">
+            <div class="menu-card-img">
+              <span class="badge-hit">+ Pedido</span>🍫
+            </div>
+            <div class="menu-card-body">
+              <div class="menu-card-name">Brigadeiro</div>
+              <div class="menu-card-desc">Brigadeiro cremoso com granulado de chocolate</div>
+              <div class="menu-card-footer">
+                <span class="menu-card-price">R$ 46,90</span>
+                <span class="menu-card-size">8 fatias</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="menu-card reveal-scale">
+            <div class="menu-card-img">🍓</div>
+            <div class="menu-card-body">
+              <div class="menu-card-name">Morango com Nutella</div>
+              <div class="menu-card-desc">Nutella e morangos frescos fatiados</div>
+              <div class="menu-card-footer">
+                <span class="menu-card-price">R$ 52,90</span>
+                <span class="menu-card-size">8 fatias</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- PASTÉIS -->
+      <div id="sec-pastel" class="menu-cat reveal-left">
+        <div class="menu-section-title">🥟 Pastéis</div>
+        <div class="menu-grid">
+
+          <div class="menu-card reveal-scale">
+            <div class="menu-card-img">🥟</div>
+            <div class="menu-card-body">
+              <div class="menu-card-name">Pastel de Carne</div>
+              <div class="menu-card-desc">Massa crocante com recheio de carne moída temperada</div>
+              <div class="menu-card-footer">
+                <span class="menu-card-price">R$ 12,90</span>
+                <span class="menu-card-size">Unidade</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="menu-card reveal-scale">
+            <div class="menu-card-img">
+              <span class="badge-hit">+ Pedido</span>🥟
+            </div>
+            <div class="menu-card-body">
+              <div class="menu-card-name">Frango com Catupiry</div>
+              <div class="menu-card-desc">Frango desfiado e catupiry no pastel crocante</div>
+              <div class="menu-card-footer">
+                <span class="menu-card-price">R$ 13,90</span>
+                <span class="menu-card-size">Unidade</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="menu-card reveal-scale">
+            <div class="menu-card-img">🥟</div>
+            <div class="menu-card-body">
+              <div class="menu-card-name">Camarão</div>
+              <div class="menu-card-desc">Camarão temperado com ervas finas</div>
+              <div class="menu-card-footer">
+                <span class="menu-card-price">R$ 16,90</span>
+                <span class="menu-card-size">Unidade</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="menu-card reveal-scale">
+            <div class="menu-card-img">🥟</div>
+            <div class="menu-card-body">
+              <div class="menu-card-name">Carne Seca com Catupiry</div>
+              <div class="menu-card-desc">Carne seca desfiada com catupiry cremoso</div>
+              <div class="menu-card-footer">
+                <span class="menu-card-price">R$ 15,90</span>
+                <span class="menu-card-size">Unidade</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- SALGADOS -->
+      <div id="sec-salgado" class="menu-cat reveal-left">
+        <div class="menu-section-title">🧆 Salgados</div>
+        <div class="menu-grid">
+
+          <div class="menu-card reveal-scale">
+            <div class="menu-card-img">🧆</div>
+            <div class="menu-card-body">
+              <div class="menu-card-name">Coxinha Suprema</div>
+              <div class="menu-card-desc">Coxinha grande de frango com catupiry</div>
+              <div class="menu-card-footer">
+                <span class="menu-card-price">R$ 9,90</span>
+                <span class="menu-card-size">Unidade</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="menu-card reveal-scale">
+            <div class="menu-card-img">🧆</div>
+            <div class="menu-card-body">
+              <div class="menu-card-name">Esfiha de Carne</div>
+              <div class="menu-card-desc">Mini esfiha assada com carne temperada</div>
+              <div class="menu-card-footer">
+                <span class="menu-card-price">R$ 34,90</span>
+                <span class="menu-card-size">Dúzia</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="menu-card reveal-scale">
+            <div class="menu-card-img">🧆</div>
+            <div class="menu-card-body">
+              <div class="menu-card-name">Empada de Frango</div>
+              <div class="menu-card-desc">Mini empada assada de frango com palmito</div>
+              <div class="menu-card-footer">
+                <span class="menu-card-price">R$ 38,90</span>
+                <span class="menu-card-size">Dúzia</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- BEBIDAS -->
+      <div id="sec-bebida" class="menu-cat reveal-left">
+        <div class="menu-section-title">🥤 Bebidas</div>
+        <div class="menu-grid">
+
+          <div class="menu-card reveal-scale">
+            <div class="menu-card-img">🥤</div>
+            <div class="menu-card-body">
+              <div class="menu-card-name">Refrigerante 2L</div>
+              <div class="menu-card-desc">Coca-Cola, Guaraná, Fanta ou Sprite</div>
+              <div class="menu-card-footer">
+                <span class="menu-card-price">R$ 12,90</span>
+                <span class="menu-card-size">2 litros</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="menu-card reveal-scale">
+            <div class="menu-card-img">🍺</div>
+            <div class="menu-card-body">
+              <div class="menu-card-name">Cerveja Long Neck</div>
+              <div class="menu-card-desc">Heineken, Budweiser ou Stella Artois</div>
+              <div class="menu-card-footer">
+                <span class="menu-card-price">R$ 9,90</span>
+                <span class="menu-card-size">355ml</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="menu-card reveal-scale">
+            <div class="menu-card-img">💧</div>
+            <div class="menu-card-body">
+              <div class="menu-card-name">Água Mineral</div>
+              <div class="menu-card-desc">Com ou sem gás</div>
+              <div class="menu-card-footer">
+                <span class="menu-card-price">R$ 4,90</span>
+                <span class="menu-card-size">500ml</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- INFO STRIP -->
+  <div class="info-strip" id="sobre">
+    <div class="info-item reveal">
+      <span class="info-icon">🔥</span>
+      <h3>Forno a Lenha</h3>
+      <p>Nossas pizzas são assadas no forno a lenha para o sabor perfeito</p>
+    </div>
+    <div class="info-item reveal" style="transition-delay: 0.15s">
+      <span class="info-icon">🛵</span>
+      <h3>Delivery Rápido</h3>
+      <p>Entregamos na sua região em até 45 minutos</p>
+    </div>
+    <div class="info-item reveal" style="transition-delay: 0.30s">
+      <span class="info-icon">⭐</span>
+      <h3>48 Anos de História</h3>
+      <p>Desde 1976 servindo qualidade e tradição a Ribeirão Pires</p>
+    </div>
+  </div>
+
+  <!-- BANNER WHATSAPP -->
+  <div class="promo-banner reveal" id="contato">
+    <h2>🍕 Peça agora pelo WhatsApp!</h2>
+    <p>Monte Castelo — Rua Euclides da Cunha, 142 — Ribeirão Pires, SP</p>
+    <a class="btn-outline" href="https://wa.me/5511000000000" target="_blank">Falar no WhatsApp →</a>
+  </div>
+
+  <!-- RODAPÉ -->
+  <footer>
+    <strong>Pizzaria &amp; Pastelaria Monte Castelo</strong> — Desde 1976<br>
+    Rua Euclides da Cunha, 142 — Ribeirão Pires, SP &nbsp;|&nbsp; Todos os direitos reservados
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
